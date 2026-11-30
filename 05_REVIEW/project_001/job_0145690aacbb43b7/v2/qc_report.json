@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "job_id": "job_0145690aacbb43b7",
+  "format": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "30/1",
+        "start_time": "0.033333",
+        "duration": "269.800000",
+        "nb_frames": "8094"
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "269.800333",
+        "nb_frames": "12648"
+      }
+    ],
+    "format": {
+      "duration": "269.833333",
+      "size": "73610490"
+    }
+  },
+  "source_audio_hash": "#format: stream checksums\n#version: 2\n#hash: SHA256\n#extradata 0,                               5, b3108813350006ef07740046fab14af9c374938867d16db02fe1a8baa5e72f10\n#software: Lavf63.16.100\n#tb 0: 1/48000\n#media_type 0: audio\n#codec_id 0: aac\n#sample_rate 0: 48000\n#channel_layout_name 0: stereo\n#stream#, size, hash\n0,     6476837, 4b13257c58e2780fcec91e2441696ea12cc00c5f0cc2fe9a1fb46f5c7c1d42f3",
+  "audio_payload_and_timestamps_unchanged": true,
+  "full_decode_ok": true,
+  "black_intervals_100ms": 0,
+  "graphic_timing_checks_mean_pixel_errors": [
+    0.12,
+    0.1,
+    0.13,
+    0.12,
+    0.15,
+    0.66,
+    0.54,
+    0.1,
+    0.44,
+    0.57
+  ],
+  "sampled_frames": [
+    28,
+    121,
+    300,
+    990,
+    1197,
+    1470,
+    1636,
+    2170,
+    2379,
+    3128,
+    3300,
+    3900,
+    4089,
+    4661,
+    5242,
+    5370,
+    6495,
+    7078,
+    7550,
+    7752,
+    7960
+  ],
+  "loudness_lufs": -16.34,
+  "true_peak_dbtp": -1.68,
+  "status": "PASS",
+  "sha256": "f75793fb578cf739d4e4e8aebe1af7a2d88a8ee1ff0d011e3df3216fb6e9bfb7",
+  "workflow_status": "QC_APPROVED",
+  "overall_score": 93,
+  "group_scores": {
+    "technical": 20,
+    "visual": 17,
+    "editing": 18,
+    "audio": 15,
+    "text_animation": 9,
+    "content_reference": 14
+  },
+  "review_notes": [
+    "Đã xem ảnh kiểm tra của 21 mốc trong MP4 và đối chiếu 10 thẻ trên bản xuất. Nhãn chính và người nói nhìn rõ, ảnh cận mềm theo độ phân giải nguồn.",
+    "Xác nhận của người dùng áp dụng cho phần cắt vấp của v1. V2 sử dụng nguyên các gói tiếng và thời điểm phát của v1; chữ trên hình là từ khóa biên tập."
+  ],
+  "retry_count": 1,
+  "approved_path": "05_REVIEW/project_001/job_0145690aacbb43b7/v2/approved/Chi-Hoa-day-du-dung-theo-mau-v2.mp4"
+}

@@ -1,0 +1,31 @@
+{
+  "job_id": "job_0145690aacbb43b7",
+  "project_id": "project_001",
+  "version": 2,
+  "workflow_status": "DELIVERED",
+  "approved_path": "D:\\AutoVideo\\05_REVIEW\\project_001\\job_0145690aacbb43b7\\v2\\approved\\Chi-Hoa-day-du-dung-theo-mau-v2.mp4",
+  "local_sha256": "f75793fb578cf739d4e4e8aebe1af7a2d88a8ee1ff0d011e3df3216fb6e9bfb7",
+  "remote_file": {
+    "id": "1QtVl6blyzjHyp91aQ5N-phlGjwnBHH2z",
+    "name": "20261129_03_chi-hoa-day-du-dung-theo-mau-v2_01.mp4",
+    "mimeType": "video/mp4",
+    "size": "73610490",
+    "parents": [
+      "1111DeDrieNM282FYXkJq4W6kvBjnX51K"
+    ],
+    "webViewLink": "https://drive.google.com/file/d/1QtVl6blyzjHyp91aQ5N-phlGjwnBHH2z/view?usp=drivesdk",
+    "createdTime": "2026-11-29T04:36:34.425Z"
+  },
+  "delivered_at": "2026-11-29T09:55:15.065205+00:00",
+  "verified_at": "2026-11-29T09:55:15.065205+00:00",
+  "verification": "Verified local QC hash and matched remote name, bytes, MIME, parent and calendar file ID.",
+  "calendar_observation": {
+    "row": 6,
+    "id": "20261129_03",
+    "post_type": "video",
+    "scheduled_time": "2026-11-29 12:30",
+    "timezone": "Asia/Ho_Chi_Minh",
+    "status": "scheduled",
+    "target_page": "Auto Bot Test"
+  }
+}

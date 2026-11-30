@@ -1,0 +1,55 @@
+# Thư viện và bộ nhớ đệm có thể tạo lại từ package-lock.json, requirements.txt
+node_modules/
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+
+# Video nguồn, mẫu và bản xuất được lưu riêng với mã nguồn
+/01_SOURCE/
+/02_REFERENCES/
+/03_OUTPUT/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# Dữ liệu trung gian theo job. Giữ script, kế hoạch, phụ đề và assets dùng khi dựng.
+/04_WORKSPACE/jobs.sqlite3
+/04_WORKSPACE/jobs.sqlite3-*
+/04_WORKSPACE/**/frames/
+/04_WORKSPACE/**/composited/
+/04_WORKSPACE/**/render-temp/
+/04_WORKSPACE/**/evidence/
+/04_WORKSPACE/**/fin-source.jpg
+/05_REVIEW/**/approved/
+/05_REVIEW/**/*.jpg
+/05_REVIEW/**/*.png
+*.log
+
+# Thông tin đăng nhập Google và cấu hình riêng trên máy
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+service_account*.json
+*.pem
+*.key
+
+# Tệp hệ điều hành
+Thumbs.db
+Desktop.ini
+.DS_Store

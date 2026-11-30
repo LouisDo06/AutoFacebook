@@ -1,0 +1,112 @@
+[
+  {
+    "s": 2.37,
+    "type": "opening",
+    "tag": "CHỦ ĐỀ HÔM NAY",
+    "title": "Đau đầu,|mất ngủ",
+    "note": "Ba điểm chị Hoa thường gặp",
+    "icon": "night",
+    "index": 0,
+    "frame": 71,
+    "duration": 96
+  },
+  {
+    "s": 39.3,
+    "type": "point",
+    "tag": "ĐIỂM 1 TRONG 3",
+    "title": "Thuốc|giảm đau",
+    "note": "",
+    "icon": "pill",
+    "index": 1,
+    "frame": 1147,
+    "duration": 96
+  },
+  {
+    "s": 53.92,
+    "type": "point",
+    "tag": "ĐIỂM 2 TRONG 3",
+    "title": "Dùng nhiều|loại thuốc bổ",
+    "note": "",
+    "icon": "jar",
+    "index": 2,
+    "frame": 1586,
+    "duration": 96
+  },
+  {
+    "s": 78.7,
+    "type": "point",
+    "tag": "ĐIỂM 3 TRONG 3",
+    "title": "Vai trò của|trái tim",
+    "note": "",
+    "icon": "heart",
+    "index": 3,
+    "frame": 2329,
+    "duration": 96
+  },
+  {
+    "s": 103.66,
+    "type": "opening",
+    "tag": "TỪ VẤN ĐỀ ĐẾN THÓI QUEN",
+    "title": "Sinh hoạt|hằng ngày",
+    "note": "Thiền định  /  Vận động",
+    "icon": "sun",
+    "index": 4,
+    "frame": 3078,
+    "duration": 96
+  },
+  {
+    "s": 135.7,
+    "type": "photo",
+    "tag": "CHỊ HOA GIỚI THIỆU",
+    "title": "Bộ đôi|trên tay",
+    "note": "bo-doi.jpg",
+    "icon": "both",
+    "index": 5,
+    "frame": 4039,
+    "duration": 96
+  },
+  {
+    "s": 154.75,
+    "type": "photo",
+    "tag": "SẢN PHẨM THỨ NHẤT",
+    "title": "Coenzyme|Q10",
+    "note": "bo-doi.jpg",
+    "icon": "red",
+    "index": 6,
+    "frame": 4611,
+    "duration": 96
+  },
+  {
+    "s": 185,
+    "type": "compare",
+    "tag": "HAI DẠNG ĐƯỢC NHẮC TỚI",
+    "title": "Coenzyme Q10",
+    "note": "",
+    "icon": "compare",
+    "index": 7,
+    "frame": 5192,
+    "duration": 96
+  },
+  {
+    "s": 261.44,
+    "type": "photo",
+    "tag": "SẢN PHẨM THỨ HAI",
+    "title": "DHA · EPA|+ SQ",
+    "note": "chi-hop.jpg",
+    "icon": "gold",
+    "index": 8,
+    "frame": 7028,
+    "duration": 96
+  },
+  {
+    "s": 283.9,
+    "type": "photo",
+    "tag": "CHI TIẾT BAO BÌ",
+    "title": "Từ DHA, EPA|đến SQ",
+    "note": "bo-doi.jpg",
+    "icon": "label",
+    "index": 9,
+    "frame": 7702,
+    "duration": 96
+  }
+]

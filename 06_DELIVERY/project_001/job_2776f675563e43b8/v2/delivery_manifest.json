@@ -1,0 +1,20 @@
+{
+  "job_id": "job_2776f675563e43b8",
+  "project_id": "project_001",
+  "version": 2,
+  "workflow_status": "DELIVERED",
+  "delivered_at": "2026-11-28T12:04:24.941317+00:00",
+  "approved_path": "D:\\AutoVideo\\05_REVIEW\\project_001\\job_2776f675563e43b8\\v2\\approved\\Gioi-thieu-san-pham-Chi-Hoa_v2.mp4",
+  "local_sha256": "856fd94b8c068e410419cf1276978d373b4fdc8f34f7153d788cc1ab914ca75e",
+  "remote_file": {
+    "id": "1z08Yl1m9ru1fYQVLo8QFSPbLhU_Nl93r",
+    "name": "project_001_Chi-Hoa_gioi-thieu-san-pham_v2.mp4",
+    "mimeType": "video/mp4",
+    "size": "6084475",
+    "parents": [
+      "1111DeDrieNM282FYXkJq4W6kvBjnX51K"
+    ],
+    "webViewLink": "https://drive.google.com/file/d/1z08Yl1m9ru1fYQVLo8QFSPbLhU_Nl93r/view?usp=drivesdk"
+  },
+  "distribution": "Cộng sự đăng Facebook thủ công."
+}

@@ -1,0 +1,48 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+ScaledBorderAndShadow: yes
+WrapStyle: 2
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Talk,Segoe UI,49,&H00FFFFFF,&H00FFFFFF,&H001B1722,&H80201620,-1,0,0,0,100,100,0,0,1,2.6,1.4,8,36,36,0,1
+Style: Wall,Segoe UI,49,&H00321E23,&H00321E23,&HAFECECE6,&HFFECECE6,-1,0,0,0,100,100,0,0,1,0.7,0,8,36,36,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.34,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs84\b900}Ba sai lầm\N{\c&H603F5A&\b900}thường gặp
+Dialogue: 0,0:00:07.10,0:00:10.20,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Trằn trọc,\N{\c&H79CDFF&\b900}ngủ không sâu giấc
+Dialogue: 0,0:00:10.60,0:00:15.30,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Sáng dậy\N{\c&H79CDFF&\b900}vẫn mệt mỏi
+Dialogue: 0,0:00:18.80,0:00:22.95,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Do tuổi tác\N{\c&H79CDFF&\b900}hay công việc?
+Dialogue: 0,0:00:29.53,0:00:33.83,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Khi khách hàng\N{\c&H79CDFF&\b900}tìm đến chị Hoa
+Dialogue: 0,0:00:33.93,0:00:37.48,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Ba sai lầm\N{\c&H79CDFF&\b900}thường gặp
+Dialogue: 0,0:00:42.83,0:00:45.78,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Thuốc giảm đau\N{\c&H79CDFF&\b900}cấp tốc
+Dialogue: 0,0:00:46.23,0:00:49.28,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Cơn đau\N{\c&H79CDFF&\b900}tạm thời
+Dialogue: 0,0:00:56.53,0:01:00.63,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Dùng nhiều loại,\N{\c&H79CDFF&\b900}vẫn chưa cải thiện?
+Dialogue: 0,0:01:02.63,0:01:06.03,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Hình dung như\N{\c&H79CDFF&\b900}một đường ống
+Dialogue: 0,0:01:12.23,0:01:16.53,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Câu chuyện về\N{\c&H79CDFF&\b900}đường lưu thông
+Dialogue: 0,0:01:24.83,0:01:28.03,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Trái tim như\N{\c&H79CDFF&\b900}một chiếc máy bơm
+Dialogue: 0,0:01:33.63,0:01:37.73,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Khi tình trạng\N{\c&H79CDFF&\b900}cứ tái diễn
+Dialogue: 0,0:01:46.43,0:01:50.48,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Bắt đầu từ\N{\c&H79CDFF&\b900}lối sống
+Dialogue: 0,0:01:51.63,0:01:54.88,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Thiền định\N{\c&H79CDFF&\b900}mỗi ngày
+Dialogue: 0,0:01:55.03,0:01:57.53,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Tập thể dục\N{\c&H79CDFF&\b900}thường xuyên
+Dialogue: 0,0:02:00.83,0:02:05.08,Talk,,0,0,0,,{\an8\move(360,887,360,878,0,155)\fad(95,105)\fs62}Dinh dưỡng\N{\c&H79CDFF&\b900}và thói quen
+Dialogue: 0,0:02:06.13,0:02:09.43,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Bộ đôi chị Hoa\N{\c&H603F5A&\b900}đang giới thiệu
+Dialogue: 0,0:02:20.08,0:02:23.58,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Nhà sản xuất\N{\c&H603F5A&\b900}tại Nhật Bản
+Dialogue: 0,0:02:24.63,0:02:27.48,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Vì sao chị Hoa\N{\c&H603F5A&\b900}kết hợp hai sản phẩm?
+Dialogue: 0,0:02:29.08,0:02:32.63,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Thành phần\N{\c&H603F5A&\b900}Coenzyme Q10
+Dialogue: 0,0:02:38.17,0:02:42.57,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Ví dụ trong\N{\c&H603F5A&\b900}thực phẩm hằng ngày
+Dialogue: 0,0:02:46.27,0:02:50.62,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Coenzyme Q10\N{\c&H603F5A&\b900}dạng khử
+Dialogue: 0,0:03:01.05,0:03:04.67,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Khả năng\N{\c&H603F5A&\b900}chuyển hóa
+Dialogue: 0,0:03:06.57,0:03:10.39,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Chị Hoa giải thích\N{\c&H603F5A&\b900}về dạng oxy hóa
+Dialogue: 0,0:03:12.93,0:03:16.08,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Một ví dụ\N{\c&H603F5A&\b900}để hình dung
+Dialogue: 0,0:03:22.51,0:03:25.93,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Quay lại câu chuyện\N{\c&H603F5A&\b900}chuyển hóa
+Dialogue: 0,0:03:29.25,0:03:33.45,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Chị Hoa nói về\N{\c&H603F5A&\b900}năng lượng cơ tim
+Dialogue: 0,0:03:39.07,0:03:42.93,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Một thành phần khác\N{\c&H603F5A&\b900}được nhắc tới
+Dialogue: 0,0:03:46.59,0:03:50.43,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Phần giải thích về\N{\c&H603F5A&\b900}chống oxy hóa
+Dialogue: 0,0:03:58.01,0:04:01.15,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}DHA và EPA\N{\c&H603F5A&\b900}trong omega-3
+Dialogue: 0,0:04:05.99,0:04:09.83,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}DHA và EPA\N{\c&H603F5A&\b900}trên hộp vàng
+Dialogue: 0,0:04:12.33,0:04:15.68,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Một chi tiết nữa\N{\c&H603F5A&\b900}trên nhãn hộp
+Dialogue: 0,0:04:23.83,0:04:28.73,Wall,,0,0,0,,{\an8\move(360,119,360,110,0,155)\fad(95,105)\fs61}Chị Hoa trở lại\N{\c&H603F5A&\b900}câu chuyện giấc ngủ
+

@@ -1,0 +1,115 @@
+{
+  "plan": {
+    "job_id": "job_2776f675563e43b8",
+    "version": 2,
+    "style": "Chân dung người giới thiệu, mở bằng hai sản phẩm, cắt theo ý, kết bằng nhãn đọc được.",
+    "objective": "Giới thiệu bộ đôi chị Hoa cầm trên tay bằng giọng nói và hình ảnh gốc.",
+    "source": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+    "reference": "02_REFERENCES/storytelling/Video Phân tích.mp4",
+    "source_orientation": "FFmpeg autorotate then horizontal flip to correct selfie labels",
+    "frame_dir": "frames",
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "durationInFrames": 468,
+    "shots": [
+      {
+        "start": 0,
+        "frames": 72,
+        "sourceIn": 133.75,
+        "cropWidth": 326,
+        "cropHeight": 580,
+        "x": 104,
+        "y": 60,
+        "role": "Mở bằng hai hộp đã lên hình",
+        "freeze": 134.2
+      },
+      {
+        "start": 72,
+        "frames": 233,
+        "sourceIn": 128.346667,
+        "cropWidth": 360,
+        "cropHeight": 640,
+        "x": 72,
+        "y": 0,
+        "role": "Về chị Hoa, giữ liền hành động đưa hộp vào giữa"
+      },
+      {
+        "start": 305,
+        "frames": 118,
+        "sourceIn": 264.75,
+        "cropWidth": 360,
+        "cropHeight": 640,
+        "x": 70,
+        "y": 0,
+        "role": "Giữ đồng bộ môi, chuyển sang đoạn nói về DHA và EPA"
+      },
+      {
+        "start": 423,
+        "frames": 45,
+        "sourceIn": 134.05,
+        "cropWidth": 279,
+        "cropHeight": 496,
+        "x": 142,
+        "y": 142,
+        "role": "Cận hai hộp, nhìn rõ mặt trước",
+        "freeze": 134.2
+      }
+    ],
+    "overlays": [
+      {
+        "start": 0,
+        "end": 72,
+        "kind": "hook",
+        "kicker": "CHỊ HOA GIỚI THIỆU",
+        "text": "Bộ đôi trên tay",
+        "accent": "chị Hoa"
+      },
+      {
+        "start": 305,
+        "end": 468,
+        "kind": "detail",
+        "kicker": "TRÊN HỘP VÀNG",
+        "text": "DHA·EPA + SQ"
+      }
+    ],
+    "audio": [
+      {
+        "startFrame": 34,
+        "frames": 271,
+        "sourceIn": 127.08
+      },
+      {
+        "startFrame": 305,
+        "frames": 118,
+        "sourceIn": 264.75
+      }
+    ],
+    "mix": "Giọng gốc, fade 10 ms ở mép cắt, cân âm −16 LUFS / trần −1.5 dBTP. Khoảng nghỉ ngắn dưới chữ mở và nhãn kết. Không thêm nhạc và SFX.",
+    "reference_techniques": "Mở bằng hình và chữ, đổi cỡ cảnh sau 2,4 giây. Chỉ dùng hình/giọng của source.",
+    "color": "Gắn BT.709 cho output HD sau chuyển ma trận từ nguồn SD khi cần. Giữ tông màu bao bì.",
+    "ending": "Giữ nhãn hộp vàng và hai hộp đến hết, không thêm CTA.",
+    "file": "Gioi-thieu-san-pham-Chi-Hoa_v2.mp4",
+    "packshot": {
+      "sourceTime": 134.2,
+      "afterHorizontalFlip": {
+        "x": 143,
+        "y": 413,
+        "width": 250,
+        "height": 218
+      },
+      "file": "pack-detail.jpg",
+      "ranges": [
+        [
+          0,
+          72
+        ],
+        [
+          423,
+          468
+        ]
+      ]
+    },
+    "revision_reason": "Thay lời lồng trên hình có chuyển động môi bằng ảnh cận bao bì ở hai đầu. Hai đoạn người nói giữ đồng bộ hình tiếng gốc."
+  }
+}

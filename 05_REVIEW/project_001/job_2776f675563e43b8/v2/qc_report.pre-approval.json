@@ -1,0 +1,62 @@
+{
+  "job_id": "job_2776f675563e43b8",
+  "version": 2,
+  "status": "REVIEW_REQUIRED",
+  "workflow_status": "QUALITY_CONTROL",
+  "quality_status": "technical_checks_passed",
+  "overall_score": null,
+  "hard_gates": {
+    "decodes_entire_file": "pass",
+    "technical_format": "pass",
+    "source_identity": "pass",
+    "expected_audio_track": "pass",
+    "brief_duration_and_aspect": "pass",
+    "content_integrity": "awaiting_independent_listening"
+  },
+  "evidence": {
+    "resolution": [
+      720,
+      1280
+    ],
+    "frames": 468,
+    "fps": 30,
+    "duration_seconds": 15.6,
+    "video_codec": "H.264",
+    "audio_codec": "AAC",
+    "integrated_lufs": -16.3,
+    "true_peak_dbtp": -1.6,
+    "black_segments_at_least_80ms": 0,
+    "visual_review_frames": [
+      20,
+      71,
+      72,
+      225,
+      306,
+      430
+    ],
+    "hash_sha256": "856FD94B8C068E410419CF1276978D373B4FDC8F34F7153D788CC1AB914CA75E",
+    "source_ranges": {
+      "speaker_sync_1": [
+        128.346667,
+        136.113334
+      ],
+      "speaker_sync_2": [
+        264.75,
+        268.683333
+      ],
+      "packshot_still": 134.2
+    }
+  },
+  "issues": [
+    {
+      "time_s": [
+        1.13,
+        10.17
+      ],
+      "severity": "review",
+      "detail": "ASR nhận tên riêng trong lời giới thiệu không nhất quán giữa hai lượt. Chữ thêm trên hình chỉ dùng tên đọc được trực tiếp từ bao bì. Nghe độc lập phần lời trước khi cấp QC_APPROVED."
+    }
+  ],
+  "next_action": "Duyệt phần lời tên sản phẩm và nhà sản xuất, sau đó hoàn tất chấm QC trước khi chuyển Agent 4.",
+  "retry_count": 1
+}

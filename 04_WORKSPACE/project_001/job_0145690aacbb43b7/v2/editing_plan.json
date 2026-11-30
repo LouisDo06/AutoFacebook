@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "version": 2,
+  "job_id": "job_0145690aacbb43b7",
+  "source": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+  "reference": "02_REFERENCES/storytelling/Video Phân tích.mp4",
+  "approved_edit": "03_OUTPUT/project_001/job_0145690aacbb43b7/v1/Chi-Hoa-ban-day-du-da-cat-vap.mp4",
+  "output": "03_OUTPUT/project_001/job_0145690aacbb43b7/v2/Chi-Hoa-day-du-dung-theo-mau-v2.mp4",
+  "expected_frames": 8094,
+  "fps": 30,
+  "keep_frames": [
+    [
+      12,
+      715
+    ],
+    [
+      735,
+      4747
+    ],
+    [
+      4770,
+      5033
+    ],
+    [
+      5336,
+      6117
+    ],
+    [
+      6574,
+      8909
+    ]
+  ],
+  "canvas": [
+    720,
+    1280
+  ],
+  "user_decision": "Đã nghe và duyệt cắt vấp. Yêu cầu dựng hình chuyên nghiệp hơn theo video mẫu.",
+  "audio": "Chép nguyên luồng AAC đã duyệt; kiểm tra hash gói âm thanh và thời điểm phát.",
+  "reference_notes": "Nhấn từ khóa trên cảnh người nói; chuyển hình ở 2,37 giây; hình minh họa xen giữa các ý, cặp nội dung so sánh, hình sản phẩm thật. Điều chỉnh nhịp cho bài nói dài 4:30.",
+  "graphics": [
+    {
+      "s": 2.37,
+      "type": "opening",
+      "tag": "CHỦ ĐỀ HÔM NAY",
+      "title": "Đau đầu,|mất ngủ",
+      "note": "Ba điểm chị Hoa thường gặp",
+      "icon": "night",
+      "index": 0,
+      "frame": 71,
+      "duration": 96
+    },
+    {
+      "s": 39.3,
+      "type": "point",
+      "tag": "ĐIỂM 1 TRONG 3",
+      "title": "Thuốc|giảm đau",
+      "note": "",
+      "icon": "pill",
+      "index": 1,
+      "frame": 1147,
+      "duration": 96
+    },
+    {
+      "s": 53.92,
+      "type": "point",
+      "tag": "ĐIỂM 2 TRONG 3",
+      "title": "Dùng nhiều|loại thuốc bổ",
+      "note": "",
+      "icon": "jar",
+      "index": 2,
+      "frame": 1586,
+      "duration": 96
+    },
+    {
+      "s": 78.7,
+      "type": "point",
+      "tag": "ĐIỂM 3 TRONG 3",
+      "title": "Vai trò của|trái tim",
+      "note": "",
+      "icon": "heart",
+      "index": 3,
+      "frame": 2329,
+      "duration": 96
+    },
+    {
+      "s": 103.66,
+      "type": "opening",
+      "tag": "TỪ VẤN ĐỀ ĐẾN THÓI QUEN",
+      "title": "Sinh hoạt|hằng ngày",
+      "note": "Thiền định  /  Vận động",
+      "icon": "sun",
+      "index": 4,
+      "frame": 3078,
+      "duration": 96
+    },
+    {
+      "s": 135.7,
+      "type": "photo",
+      "tag": "CHỊ HOA GIỚI THIỆU",
+      "title": "Bộ đôi|trên tay",
+      "note": "bo-doi.jpg",
+      "icon": "both",
+      "index": 5,
+      "frame": 4039,
+      "duration": 96
+    },
+    {
+      "s": 154.75,
+      "type": "photo",
+      "tag": "SẢN PHẨM THỨ NHẤT",
+      "title": "Coenzyme|Q10",
+      "note": "bo-doi.jpg",
+      "icon": "red",
+      "index": 6,
+      "frame": 4611,
+      "duration": 96
+    },
+    {
+      "s": 185,
+      "type": "compare",
+      "tag": "HAI DẠNG ĐƯỢC NHẮC TỚI",
+      "title": "Coenzyme Q10",
+      "note": "",
+      "icon": "compare",
+      "index": 7,
+      "frame": 5192,
+      "duration": 96
+    },
+    {
+      "s": 261.44,
+      "type": "photo",
+      "tag": "SẢN PHẨM THỨ HAI",
+      "title": "DHA · EPA|+ SQ",
+      "note": "chi-hop.jpg",
+      "icon": "gold",
+      "index": 8,
+      "frame": 7028,
+      "duration": 96
+    },
+    {
+      "s": 283.9,
+      "type": "photo",
+      "tag": "CHI TIẾT BAO BÌ",
+      "title": "Từ DHA, EPA|đến SQ",
+      "note": "bo-doi.jpg",
+      "icon": "label",
+      "index": 9,
+      "frame": 7702,
+      "duration": 96
+    }
+  ],
+  "callouts": [
+    {
+      "in_s": 0,
+      "out_s": 2.3400000000000003,
+      "lines": [
+        "Ba sai lầm",
+        "thường gặp"
+      ]
+    },
+    {
+      "in_s": 7.1,
+      "out_s": 10.2,
+      "lines": [
+        "Trằn trọc,",
+        "ngủ không sâu giấc"
+      ]
+    },
+    {
+      "in_s": 10.6,
+      "out_s": 15.3,
+      "lines": [
+        "Sáng dậy",
+        "vẫn mệt mỏi"
+      ]
+    },
+    {
+      "in_s": 18.8,
+      "out_s": 22.95,
+      "lines": [
+        "Do tuổi tác",
+        "hay công việc?"
+      ]
+    },
+    {
+      "in_s": 29.533333333333335,
+      "out_s": 33.833333333333336,
+      "lines": [
+        "Khi khách hàng",
+        "tìm đến chị Hoa"
+      ]
+    },
+    {
+      "in_s": 33.93333333333333,
+      "out_s": 37.483333333333334,
+      "lines": [
+        "Ba sai lầm",
+        "thường gặp"
+      ]
+    },
+    {
+      "in_s": 42.833333333333336,
+      "out_s": 45.78333333333333,
+      "lines": [
+        "Thuốc giảm đau",
+        "cấp tốc"
+      ]
+    },
+    {
+      "in_s": 46.233333333333334,
+      "out_s": 49.28333333333333,
+      "lines": [
+        "Cơn đau",
+        "tạm thời"
+      ]
+    },
+    {
+      "in_s": 56.53333333333333,
+      "out_s": 60.63333333333333,
+      "lines": [
+        "Dùng nhiều loại,",
+        "vẫn chưa cải thiện?"
+      ]
+    },
+    {
+      "in_s": 62.63333333333333,
+      "out_s": 66.03333333333333,
+      "lines": [
+        "Hình dung như",
+        "một đường ống"
+      ]
+    },
+    {
+      "in_s": 72.23333333333333,
+      "out_s": 76.53333333333333,
+      "lines": [
+        "Câu chuyện về",
+        "đường lưu thông"
+      ]
+    },
+    {
+      "in_s": 84.83333333333333,
+      "out_s": 88.03333333333333,
+      "lines": [
+        "Trái tim như",
+        "một chiếc máy bơm"
+      ]
+    },
+    {
+      "in_s": 93.63333333333334,
+      "out_s": 97.73333333333333,
+      "lines": [
+        "Khi tình trạng",
+        "cứ tái diễn"
+      ]
+    },
+    {
+      "in_s": 106.43333333333334,
+      "out_s": 110.48333333333333,
+      "lines": [
+        "Bắt đầu từ",
+        "lối sống"
+      ]
+    },
+    {
+      "in_s": 111.63333333333334,
+      "out_s": 114.88333333333334,
+      "lines": [
+        "Thiền định",
+        "mỗi ngày"
+      ]
+    },
+    {
+      "in_s": 115.03333333333333,
+      "out_s": 117.53333333333333,
+      "lines": [
+        "Tập thể dục",
+        "thường xuyên"
+      ]
+    },
+    {
+      "in_s": 120.83333333333333,
+      "out_s": 125.08333333333333,
+      "lines": [
+        "Dinh dưỡng",
+        "và thói quen"
+      ]
+    },
+    {
+      "in_s": 126.13333333333334,
+      "out_s": 129.43333333333334,
+      "lines": [
+        "Bộ đôi chị Hoa",
+        "đang giới thiệu"
+      ]
+    },
+    {
+      "in_s": 140.08333333333334,
+      "out_s": 143.58333333333334,
+      "lines": [
+        "Nhà sản xuất",
+        "tại Nhật Bản"
+      ]
+    },
+    {
+      "in_s": 144.63333333333333,
+      "out_s": 147.48333333333332,
+      "lines": [
+        "Vì sao chị Hoa",
+        "kết hợp hai sản phẩm?"
+      ]
+    },
+    {
+      "in_s": 149.08333333333334,
+      "out_s": 152.63333333333333,
+      "lines": [
+        "Thành phần",
+        "Coenzyme Q10"
+      ]
+    },
+    {
+      "in_s": 158.16666666666666,
+      "out_s": 162.56666666666666,
+      "lines": [
+        "Ví dụ trong",
+        "thực phẩm hằng ngày"
+      ]
+    },
+    {
+      "in_s": 166.26666666666668,
+      "out_s": 170.61666666666667,
+      "lines": [
+        "Coenzyme Q10",
+        "dạng khử"
+      ]
+    },
+    {
+      "in_s": 181.04666666666665,
+      "out_s": 184.66666666666666,
+      "lines": [
+        "Khả năng",
+        "chuyển hóa"
+      ]
+    },
+    {
+      "in_s": 186.56666666666666,
+      "out_s": 190.38666666666666,
+      "lines": [
+        "Chị Hoa giải thích",
+        "về dạng oxy hóa"
+      ]
+    },
+    {
+      "in_s": 192.93333333333334,
+      "out_s": 196.08333333333334,
+      "lines": [
+        "Một ví dụ",
+        "để hình dung"
+      ]
+    },
+    {
+      "in_s": 202.51333333333335,
+      "out_s": 205.93333333333334,
+      "lines": [
+        "Quay lại câu chuyện",
+        "chuyển hóa"
+      ]
+    },
+    {
+      "in_s": 209.2533333333333,
+      "out_s": 213.45333333333335,
+      "lines": [
+        "Chị Hoa nói về",
+        "năng lượng cơ tim"
+      ]
+    },
+    {
+      "in_s": 219.07333333333335,
+      "out_s": 222.93333333333334,
+      "lines": [
+        "Một thành phần khác",
+        "được nhắc tới"
+      ]
+    },
+    {
+      "in_s": 226.5933333333333,
+      "out_s": 230.43333333333337,
+      "lines": [
+        "Phần giải thích về",
+        "chống oxy hóa"
+      ]
+    },
+    {
+      "in_s": 238.01333333333335,
+      "out_s": 241.1533333333333,
+      "lines": [
+        "DHA và EPA",
+        "trong omega-3"
+      ]
+    },
+    {
+      "in_s": 245.99333333333337,
+      "out_s": 249.83333333333334,
+      "lines": [
+        "DHA và EPA",
+        "trên hộp vàng"
+      ]
+    },
+    {
+      "in_s": 252.33333333333334,
+      "out_s": 255.68333333333334,
+      "lines": [
+        "Một chi tiết nữa",
+        "trên nhãn hộp"
+      ]
+    },
+    {
+      "in_s": 263.8333333333333,
+      "out_s": 268.73333333333335,
+      "lines": [
+        "Chị Hoa trở lại",
+        "câu chuyện giấc ngủ"
+      ]
+    }
+  ],
+  "technical": "Dùng hình bản cắt vấp, cắt vùng mờ và thay đổi cỡ hình người nói ở ranh giới ý. Dùng Remotion dựng thẻ động, FFmpeg ghép với phần chữ nhấn. Không lấy hình hay âm thanh từ mẫu."
+}

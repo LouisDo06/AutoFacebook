@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "job_id": "job_0145690aacbb43b7",
+  "source": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+  "reference": "02_REFERENCES/storytelling/Video Phân tích.mp4",
+  "output": "03_OUTPUT/project_001/job_0145690aacbb43b7/v1/Chi-Hoa-ban-day-du-da-cat-vap.mp4",
+  "brief": "Giữ thông điệp đầy đủ, loại lời vấp và trùng, theo nguyên thứ tự. Người dùng giao dựng lại theo yêu cầu mới.",
+  "fps": 30,
+  "canvas": [
+    720,
+    1280
+  ],
+  "mix": "Giọng thật, tốc độ gốc, không ghép từ, không thêm lời/nhạc. Làm mềm mép cắt 5 ms và cân âm.",
+  "picture": "Lật lại hình selfie cho nhãn đọc đúng chiều. Giữ trọn khung hình của máy quay, nền mờ mở rộng hai biên trên dưới.",
+  "keep_frames": [
+    [
+      12,
+      715
+    ],
+    [
+      735,
+      4747
+    ],
+    [
+      4770,
+      5033
+    ],
+    [
+      5336,
+      6117
+    ],
+    [
+      6574,
+      8909
+    ]
+  ],
+  "cuts": [
+    {
+      "source_in_s": 0,
+      "source_out_s": 0.4,
+      "reason": "Dọn đầu máy, giữ hơi lấy đà trước chữ đầu."
+    },
+    {
+      "source_in_s": 23.833333333333332,
+      "source_out_s": 24.5,
+      "reason": "Thu gọn khoảng nghỉ giữa hai câu."
+    },
+    {
+      "source_in_s": 158.23333333333332,
+      "source_out_s": 159,
+      "reason": "Thu gọn chỗ ngập ngừng giữa cụm đang liệt kê."
+    },
+    {
+      "source_in_s": 167.76666666666668,
+      "source_out_s": 177.86666666666667,
+      "reason": "Giữ phần ví dụ về thực phẩm ở lần nói đầu. Bỏ cụm bỏ dở, khoảng chờ và lần lặp lại câu hỏi; nối vào lời giải thích."
+    },
+    {
+      "source_in_s": 203.9,
+      "source_out_s": 219.13333333333333,
+      "reason": "Bỏ lần so sánh nói dở và khoảng chờ; giữ nguyên lần nói lại đầy đủ cùng toàn bộ ví dụ phía sau."
+    },
+    {
+      "source_in_s": 296.96666666666664,
+      "source_out_s": 300.06666666666666,
+      "reason": "Kết sau câu hoàn chỉnh. File gốc dừng giữa lời dẫn sang câu tiếp theo."
+    }
+  ],
+  "expected_frames": 8094,
+  "expected_seconds": 269.8
+}

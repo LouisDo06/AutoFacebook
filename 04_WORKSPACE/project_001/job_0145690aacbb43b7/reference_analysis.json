@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "job_id": "job_0145690aacbb43b7",
+  "reference": "02_REFERENCES/storytelling/Video Phân tích.mp4",
+  "basis": "Dùng lại kết quả phân tích của cùng video mẫu từ job_b794e29f31a347ab/reference_analysis.json.",
+  "application": "Ưu tiên mạch nói, nối theo ranh giới ý; bỏ giới hạn 15–30 giây theo brief mới, giữ thứ tự thuyết trình."
+}

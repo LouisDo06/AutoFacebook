@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "job_id": "job_b794e29f31a347ab",
+  "project_id": "project_001",
+  "source_file": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+  "media": {
+    "duration_s": 300.141134,
+    "stored": [
+      640,
+      480
+    ],
+    "rotation_deg": -90,
+    "display": [
+      480,
+      640
+    ],
+    "codec": "H.264",
+    "audio": "AAC stereo 44100 Hz",
+    "integrated_lufs": -22.15,
+    "true_peak_dbtp": -0.14,
+    "full_decode_ok": true
+  },
+  "method": "FFprobe, giải mã FFmpeg toàn bộ, đo loudnorm, xem ảnh mỗi 5 giây trên toàn video và mỗi 2 giây trên hai trích đoạn đã xoay và lật ngang cho nhãn đúng chiều.",
+  "evidence": [
+    "evidence/source_5s.jpg",
+    "evidence/detail-A.jpg",
+    "evidence/detail-B.jpg",
+    "evidence/source_audio.log"
+  ],
+  "observations": [
+    "Một góc quay cố định. Trong khoảng hai phút đầu, hình chủ yếu là người nói và tay trước bàn. Khoảng 02:12–02:15 xuất hiện hai hộp. Từ đó người nói cầm, đặt và chỉ hộp.",
+    "Vùng chữ nhỏ mềm khi phóng lớn. Khi chuyển từ 3:4 sang 9:16 cần theo vị trí tay và hộp ở sát cạnh; ưu tiên giữ cả hai nhãn trong khung.",
+    "Mức đỉnh gần 0 dBTP, phải đo lại bản phối cuối nếu tăng âm lượng."
+  ],
+  "proposals": [
+    {
+      "id": "A",
+      "in_s": 127,
+      "out_s": 144.8,
+      "role": "Giới thiệu hai hộp",
+      "visual": "Ban đầu hai tay trên bàn; khoảng 131–135 giây chị Hoa quay sang và đưa cả hai hộp lên ngang ngực. Sau đó đặt lại trước người.",
+      "rationale": "Một động tác có đầu và cuối, người xem nhận ra hai sản phẩm ngay khi chúng xuất hiện. Có thể mở bằng hình hai hộp rồi về động tác nâng hộp.",
+      "preview": "evidence/nguon-A.mp4"
+    },
+    {
+      "id": "B",
+      "in_s": 260.6,
+      "out_s": 279,
+      "role": "Tập trung vào hộp vàng",
+      "visual": "Hai hộp đã có trong khung. Khoảng 262.6–266.6 giây chị Hoa chỉ vào mặt trước của hộp vàng. Đoạn sau tiếp tục nói và đưa tay lên lại.",
+      "rationale": "Phù hợp làm đoạn nhận diện bao bì hoặc cảnh bổ sung sau phần giới thiệu. Có ít thay đổi hình hơn phương án A.",
+      "preview": "evidence/nguon-B.mp4"
+    }
+  ],
+  "recommended": "A",
+  "uncertainties": [
+    "Chưa xác minh từng câu thoại trong lượt mới. Mốc trích là cửa sổ chọn nội dung theo hình, cần rà lại đầu–cuối câu khi lập kế hoạch.",
+    "Chỉ nhấn chữ đọc rõ trên bao bì. Lời về tên riêng, thành phần, số liệu hoặc công dụng cần đối chiếu nếu dùng."
+  ]
+}

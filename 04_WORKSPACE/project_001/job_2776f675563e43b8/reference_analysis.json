@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "job_id": "job_2776f675563e43b8",
+  "file": "02_REFERENCES/storytelling/Video Phân tích.mp4",
+  "duration_s": 60.266667,
+  "width": 576,
+  "height": 1024,
+  "fps": 30,
+  "codec": "H.264 / AAC",
+  "method": "Lấy mẫu toàn timeline 1 ảnh/giây, 4 ảnh/giây trên 9 giây đầu. Dò thay đổi cảnh FFmpeg; các thời điểm phát hiện là mốc ứng viên. Nhận dạng tiếng Việt riêng phần mở đầu bằng Whisper trên máy.",
+  "selection": "Reference duy nhất được chỉ định. Phù hợp vì cả hai có người nói nhìn máy; source có cử chỉ thật có thể dùng thay cảnh demo. Không nhập footage hoặc nhạc của reference.",
+  "timeline": [
+    {
+      "in_s": 0,
+      "out_s": 2.37,
+      "visual": "Người nói ở giữa khung, mở bằng mệnh đề cụ thể về ChatGPT dựng video, chữ tương phản trắng/cam gần người.",
+      "audio": "Giọng nói nêu ngay ý chính.",
+      "apply": "Trực tiếp: mở ngay bằng câu hỏi/ý chính và tiêu đề ngắn."
+    },
+    {
+      "in_s": 2.37,
+      "out_s": 6.93,
+      "visual": "Cắt qua khung demo nền sáng; xen người nói thu nhỏ và thẻ tím có số/đồ họa. Các đổi hình rõ quanh 3.70, 4.63 và 5.60 giây.",
+      "audio": "Lời nói liệt kê ví dụ, hình thay theo ý; chưa xác minh SFX riêng.",
+      "apply": "Biến đổi: dùng tay giơ hai ngón, chữ theo hai ý hoặc cảnh nâng hộp của chính source khi phù hợp chủ đề."
+    },
+    {
+      "in_s": 6.93,
+      "out_s": 9.2,
+      "visual": "Thẻ tiêu đề và nhân vật minh họa chuyển sang phần hướng dẫn.",
+      "apply": "Biến đổi thành một dòng dẫn; cân nhắc thời lượng bản ngắn."
+    },
+    {
+      "in_s": 9.2,
+      "out_s": 37.4,
+      "visual": "Quay giao diện thao tác; phụ đề dưới hình với từ khóa nhấn màu.",
+      "apply": "Không áp dụng cảnh quay màn hình: source không có cảnh thao tác phần mềm."
+    },
+    {
+      "in_s": 37.4,
+      "out_s": 46.67,
+      "visual": "So sánh kết quả với clip gốc trên cùng khung; tiêu đề/từ khóa đánh dấu hai bên.",
+      "apply": "Không dựng so sánh công dụng trước/sau từ source này."
+    },
+    {
+      "in_s": 46.67,
+      "out_s": 52.87,
+      "visual": "Chuyển qua thẻ các công cụ, bàn phím và thiết bị.",
+      "apply": "Chỉ mượn nhịp đổi hình khi chuyển ý."
+    },
+    {
+      "in_s": 52.87,
+      "out_s": 60.267,
+      "visual": "CTA bình luận, mascot và thẻ tài khoản để kết.",
+      "apply": "Không bê CTA của mẫu. Đề xuất kết ở ví dụ thứ hai của chị Hoa."
+    }
+  ],
+  "uncertain": [
+    "Tên font, cỡ chữ nguyên bản, preset chỉnh màu, thông số mix và timing SFX chưa được xác minh."
+  ]
+}

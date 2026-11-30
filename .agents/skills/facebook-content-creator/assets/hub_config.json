@@ -1,0 +1,15 @@
+{
+  "drive_hub_folder_name": "Facebook_Content_Hub",
+  "drive_hub_folder_id": "1rU45HtyRn4cV1sj-yLpNNgHnCfHzKxpt",
+  "spreadsheet_name": "00_Content_Calendar",
+  "spreadsheet_id": "1Wnx2hUlbREcTLI3xtk-gCf4iFJnGGzbhhrTWmEpsQb8",
+  "sheet_tab": "Content_Calendar",
+  "default_target_page": "Auto Bot Test",
+  "default_status": "ready",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "min_lead_minutes": 15,
+  "max_days_text_photo": 75,
+  "max_days_video_reel": 29,
+  "reel_min_seconds": 3,
+  "reel_max_seconds": 90
+}

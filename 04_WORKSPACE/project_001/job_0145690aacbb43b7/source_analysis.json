@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "job_id": "job_0145690aacbb43b7",
+  "source": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+  "duration_s": 300.141134,
+  "speech_review": "Hai lượt ASR tiếng Việt (base trên PCM xác minh trùng mã băm, small nhận dạng mới theo từ), đối chiếu khoảng nghỉ và mức tín hiệu ở ranh giới. Số và tên trong ASR là gợi ý để định vị.",
+  "evidence": [
+    "loi-theo-moc.json",
+    "khoang-nghi.log"
+  ],
+  "retained_sections": [
+    [
+      0,
+      39,
+      "Dẫn nhập và tình huống khách hàng"
+    ],
+    [
+      39,
+      103.4,
+      "Ba điểm chị Hoa trình bày và phần tổng kết"
+    ],
+    [
+      103.4,
+      127,
+      "Thói quen và chuyển ý"
+    ],
+    [
+      127,
+      145,
+      "Giới thiệu hai sản phẩm"
+    ],
+    [
+      145,
+      260.7,
+      "Giải thích sản phẩm thứ nhất, các ví dụ và so sánh"
+    ],
+    [
+      260.7,
+      296.97,
+      "Giải thích sản phẩm thứ hai và kết ý"
+    ]
+  ],
+  "cuts": [
+    {
+      "source_in_s": 0,
+      "source_out_s": 0.4,
+      "reason": "Dọn đầu máy, giữ hơi lấy đà trước chữ đầu."
+    },
+    {
+      "source_in_s": 23.833333333333332,
+      "source_out_s": 24.5,
+      "reason": "Thu gọn khoảng nghỉ giữa hai câu."
+    },
+    {
+      "source_in_s": 158.23333333333332,
+      "source_out_s": 159,
+      "reason": "Thu gọn chỗ ngập ngừng giữa cụm đang liệt kê."
+    },
+    {
+      "source_in_s": 167.76666666666668,
+      "source_out_s": 177.86666666666667,
+      "reason": "Giữ phần ví dụ về thực phẩm ở lần nói đầu. Bỏ cụm bỏ dở, khoảng chờ và lần lặp lại câu hỏi; nối vào lời giải thích."
+    },
+    {
+      "source_in_s": 203.9,
+      "source_out_s": 219.13333333333333,
+      "reason": "Bỏ lần so sánh nói dở và khoảng chờ; giữ nguyên lần nói lại đầy đủ cùng toàn bộ ví dụ phía sau."
+    },
+    {
+      "source_in_s": 296.96666666666664,
+      "source_out_s": 300.06666666666666,
+      "reason": "Kết sau câu hoàn chỉnh. File gốc dừng giữa lời dẫn sang câu tiếp theo."
+    }
+  ]
+}

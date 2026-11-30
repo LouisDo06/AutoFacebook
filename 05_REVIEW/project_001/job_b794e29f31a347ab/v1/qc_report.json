@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "job_id": "job_b794e29f31a347ab",
+  "version": 1,
+  "selection": "A",
+  "workflow_status": "REVIEW_REQUIRED",
+  "status": "REVIEW_REQUIRED",
+  "output": "03_OUTPUT/project_001/job_b794e29f31a347ab/v1/Chi-Hoa-gioi-thieu-bo-doi-A-v1.mp4",
+  "overall_score": null,
+  "score_status": "Điểm tạm cho các nhóm đã kiểm tra; tổng điểm chốt sau xác minh lời.",
+  "group_scores_provisional": {
+    "technical": 20,
+    "visual": 17,
+    "editing": 18,
+    "audio": null,
+    "text_animation": 9,
+    "content_reference": null
+  },
+  "hard_gates": {
+    "full_decode": "PASS",
+    "format": "PASS",
+    "selected_source_and_reference": "PASS",
+    "audio_present": "PASS",
+    "original_speech_accuracy": "PENDING_USER",
+    "critical_render_errors": "PASS"
+  },
+  "evidence": {
+    "hash_sha256": "B7BC3A5B69A53AED9C29DE79A91266C0D1D5F6B76B82571314802074F17B8ED6",
+    "frames": 534,
+    "duration_s": 17.8,
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "video_codec": "H.264",
+    "audio_codec": "AAC 48 kHz stereo",
+    "integrated_lufs": -16.95,
+    "true_peak_dbtp": -1.8,
+    "black_intervals_at_least_80ms": 0,
+    "visual_frames": [
+      10,
+      70,
+      71,
+      158,
+      203,
+      238,
+      340,
+      440,
+      532
+    ],
+    "visual_observations": "Tiêu đề trên nền tối, hai sản phẩm rõ ở phần mở. Thấy liền động tác nâng rồi đặt hộp xuống. Mép dưới hai hộp ra ngoài khung khi đặt xuống bàn ở cuối, nhãn chính còn nhìn được. Chữ nhỏ trên bao bì mềm.",
+    "files": [
+      "kiem-tra-khung-hinh.jpg",
+      "decode-audio.log"
+    ],
+    "source_audio_alignment": {
+      "measured_offset_ms": 0,
+      "envelope_correlation": 0.9961,
+      "resolution_ms": 10
+    }
+  },
+  "issues": [
+    {
+      "start_s": 0,
+      "end_s": 17.8,
+      "focus_s": [
+        9.1,
+        17.8
+      ],
+      "detail": "Bản mới giữ câu giới thiệu và phần lời tiếp theo dài hơn phần đã được xác minh trong bản cũ. Cần nghe lại tên sản phẩm và xác nhận câu cuối trọn ý.",
+      "status": "OPEN"
+    }
+  ],
+  "next_action": "Người dùng nghe bản v1 xác nhận lời trước khi cấp QC_APPROVED và bàn giao.",
+  "retry_count": 0
+}

@@ -1,0 +1,82 @@
+{
+  "plan": {
+    "schema_version": 1,
+    "job_id": "job_b794e29f31a347ab",
+    "version": 1,
+    "selection": {
+      "choice": "A",
+      "confirmation": "A",
+      "sourceRange": [
+        127,
+        144.8
+      ]
+    },
+    "source": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+    "reference": "02_REFERENCES/storytelling/Video Phân tích.mp4",
+    "objective": "Giới thiệu bộ đôi trên tay chị Hoa. Mở bằng hình hai hộp và quay về động tác nâng, giữ giọng gốc liên tục.",
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "durationInFrames": 534,
+    "frame_dir": "frames",
+    "file": "Chi-Hoa-gioi-thieu-bo-doi-A-v1.mp4",
+    "shots": [
+      {
+        "start": 0,
+        "frames": 71,
+        "sourceIn": 127,
+        "cropWidth": 360,
+        "cropHeight": 640,
+        "x": 78,
+        "y": 0,
+        "role": "Chi tiết hai hộp từ giây 134.2, tiêu đề của composition ProductPortrait. Tiếng bắt đầu từ 127 giây."
+      },
+      {
+        "start": 71,
+        "frames": 463,
+        "sourceIn": 129.366667,
+        "cropWidth": 360,
+        "cropHeight": 640,
+        "x": 76,
+        "y": 0,
+        "role": "Trở về góc máy dọc, hành động nâng hộp và đặt về bàn đi liền tiếng."
+      }
+    ],
+    "packshot": {
+      "sourceTime": 134.2,
+      "afterHorizontalFlip": {
+        "x": 143,
+        "y": 413,
+        "width": 250,
+        "height": 218
+      },
+      "file": "pack-detail.jpg",
+      "ranges": [
+        [
+          0,
+          71
+        ]
+      ]
+    },
+    "overlays": [],
+    "audio": [
+      {
+        "startFrame": 0,
+        "frames": 534,
+        "sourceIn": 127
+      }
+    ],
+    "audio_target": {
+      "integrated_lufs": -16,
+      "true_peak_max_dbtp": -1.5,
+      "transitions": "Fade 10 ms hai mép; giữ lời gốc liền mạch, không thêm nhạc."
+    },
+    "qc_note": "Mốc thoát gần khoảng nghỉ 144.85 giây. Phần lời sau mốc 136.1 chưa được người dùng xác minh trong bản này. Cần nghe xác nhận tên riêng và câu cuối trước khi giao.",
+    "reference_techniques": "Mở bằng tiêu đề trên chi tiết sản phẩm và đổi hình ở giây 2.37. Dùng hình và tiếng của nguồn.",
+    "color": "Giữ màu bao bì, chuyển ma trận màu sang BT.709.",
+    "tools": {
+      "project": "video_engine/remotion",
+      "composition": "ProductPortrait"
+    }
+  }
+}

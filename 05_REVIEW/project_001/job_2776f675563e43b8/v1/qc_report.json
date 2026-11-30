@@ -1,0 +1,50 @@
+{
+  "job_id": "job_2776f675563e43b8",
+  "version": 1,
+  "status": "NEEDS_REVISION",
+  "overall_score": 82,
+  "groups": {
+    "technical": 20,
+    "visual": 17,
+    "editing": 15,
+    "audio": 9,
+    "text": 8,
+    "content": 13
+  },
+  "hard_gates": {
+    "valid_media": true,
+    "requested_format": true,
+    "decodable": true,
+    "expected_audio": true,
+    "source_integrity": true,
+    "content_integrity": true,
+    "user_constraints": true
+  },
+  "issues": [
+    {
+      "seconds": [
+        1.133,
+        2.4
+      ],
+      "severity": "major",
+      "evidence": "Câu thoại lấy từ 127,08 giây nhưng cảnh mở lấy từ 133,75 giây, nhìn thấy môi đang nói câu khác.",
+      "recommendation": "Cận sản phẩm trong phần mở; không để lộ môi người nói."
+    },
+    {
+      "seconds": [
+        14.1,
+        15.6
+      ],
+      "severity": "major",
+      "evidence": "Đoạn kết còn thấy môi cử động trong khoảng giữ hình không lời.",
+      "recommendation": "Thay bằng khung nhãn sản phẩm."
+    }
+  ],
+  "sound": {
+    "integrated_lufs": -16.3,
+    "true_peak_dbtp": -1.6
+  },
+  "sha256": "D1D22A59D7D3CFDFD15669239B578A3A99C83511F26DFD2F666E1B550B3B0A2E",
+  "next_action": "render_v2",
+  "review_method": "Technical measurements plus visual editorial review in Codex."
+}

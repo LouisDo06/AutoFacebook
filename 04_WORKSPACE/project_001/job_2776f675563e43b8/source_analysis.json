@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "job_id": "job_2776f675563e43b8",
+  "project_id": "project_001",
+  "source_file": "01_SOURCE/project_001/raw_videos/Video chị hoa.mp4",
+  "media": {
+    "duration_s": 300.141,
+    "stored": [
+      640,
+      480
+    ],
+    "rotation_deg": -90,
+    "display": [
+      480,
+      640
+    ],
+    "codec": "h264",
+    "audio": "AAC stereo 44100 Hz",
+    "integrated_lufs": -22.1,
+    "true_peak_dbtp": -0.1
+  },
+  "method": "FFprobe, ảnh lấy mẫu suốt clip cách khoảng 4 giây, kiểm tra dày vùng đưa hộp, dò đổi cảnh FFmpeg ở ngưỡng 0.28, đo EBU R128 và Whisper small tiếng Việt trên máy. Nhận dạng lại riêng đoạn chọn. Mốc nội dung là xấp xỉ. Transcript tự động có lỗi với thuật ngữ, số và tên sản phẩm.",
+  "shots": {
+    "hard_cut_candidates_at_threshold": 0,
+    "observed": "Một góc máy cố định. Chị Hoa ngồi trước bàn, cây xanh bên trái và nền tường sáng. Chuyển biến thị giác chính là nét mặt, cử chỉ và hai hộp được đưa vào khung."
+  },
+  "timeline": [
+    {
+      "in_s": 0,
+      "out_s": 18.66,
+      "role": "hook dự phòng",
+      "note": "Nêu chủ đề đau đầu, mất ngủ; người nói nhìn máy. Câu mở hứa kể ba sai lầm, đoạn ngắn này chưa giải đáp đủ ba."
+    },
+    {
+      "in_s": 18.66,
+      "out_s": 103.4,
+      "note": "Tiếp tục nói về triệu chứng và các sai lầm. Nhiều mệnh đề về sức khỏe cần giữ ngữ cảnh, chưa xác minh y khoa."
+    },
+    {
+      "in_s": 103.4,
+      "out_s": 118.65,
+      "role": "đề xuất chính",
+      "note": "Một câu hỏi chuyển đoạn rồi đến hai ví dụ thói quen: thiền và tập thể dục. Giữ tiếng liền mạch. Cử chỉ giơ hai ngón bổ sung hình minh họa thật. Câu mở có từ chỉ ngữ cảnh nên bổ sung tiêu đề trung tính ngay khi dựng."
+    },
+    {
+      "in_s": 118.65,
+      "out_s": 126.997,
+      "note": "Lời tiếp có con số và nhận dạng thiếu chắc chắn."
+    },
+    {
+      "in_s": 126.997,
+      "out_s": 144.81,
+      "role": "phương án giới thiệu sản phẩm",
+      "note": "Giới thiệu bộ đôi; khoảng 132–134 giây hai hộp chuyển từ mép bàn vào giữa khung. Dùng phần động tác này làm B-roll; các phát biểu xếp hạng hoặc xuất xứ chỉ nên dùng sau đối chiếu."
+    },
+    {
+      "in_s": 144.81,
+      "out_s": 176.77,
+      "note": "Có câu hỏi vì sao kết hợp hai sản phẩm, rồi xuất hiện lần nói lại. Tránh dùng trùng cả hai lần."
+    },
+    {
+      "in_s": 176.77,
+      "out_s": 260.63,
+      "note": "Giải thích về thành phần và công dụng, có số liệu so sánh và lời nói lặp."
+    },
+    {
+      "in_s": 260.63,
+      "out_s": 300.141,
+      "note": "Chị Hoa chỉ và chạm vào hộp khi tiếp tục giải thích; đoạn cuối có lời chuyển sang người xem. Không xác định chính xác các tên chuyên môn từ ASR."
+    }
+  ],
+  "proposal": {
+    "target_aspect": "9:16",
+    "duration_range_s": [
+      15,
+      30
+    ],
+    "source_in_s": 103.4,
+    "source_out_s": 118.65,
+    "review_excerpt_duration_s": 15.266667,
+    "preview_is_approved": false,
+    "overlay_suggestion": "Chị Hoa chia sẻ hai thói quen hằng ngày",
+    "beats": [
+      {
+        "out": [
+          0,
+          3.9
+        ],
+        "action": "Mở bằng mặt và câu hỏi. Thêm tiêu đề biên tập nhỏ ở vùng tường trống."
+      },
+      {
+        "out": [
+          3.9,
+          9.2
+        ],
+        "action": "Giữ nhịp chuyển ý và cử chỉ tay. Có thể đổi cỡ khung nhẹ ở nhịp tay."
+      },
+      {
+        "out": [
+          9.2,
+          15.25
+        ],
+        "action": "Đánh chữ ‘Thiền định’ rồi ‘Tập thể dục’ theo lời. Kết ở cuối cụm ‘tập thể dục thường xuyên’."
+      }
+    ],
+    "crop": "Crop giữa 360×640 cho excerpt; kiểm thấy mặt và cử chỉ giơ hai ngón. Cảnh đưa hộp cần tùy chỉnh khung theo tay, nhãn có vẻ ngược do hình gương. Không phóng lớn thêm để đọc chữ sản phẩm.",
+    "audio_note": "Đo lại trên bản mix cuối. Đỉnh của source gần 0 dBTP nên tránh cộng gain đồng loạt.",
+    "status": "AWAITING_SELECTION"
+  }
+}
